@@ -18,7 +18,7 @@ References and resources from Sorrel's talk at LeadDev Berlin 2023.
 
 ## Tools
 
-+ Sorrel Harriet (2023) Learning Culture Survey [Questions]() and [Example](https://forms.gle/XqdgQip5EkKoJ1wg8) 
++ Sorrel Harriet (2023) [Learning Culture Survey (Questions)](https://github.com/sharriet/measuring-learning-culture/tree/main) and [Example](https://forms.gle/XqdgQip5EkKoJ1wg8) 
 + Matthew Skelton (2021) [Team Cognitive Load assessment](https://github.com/TeamTopologies/Team-Cognitive-Load-Assessment)
 
 
