@@ -16,6 +16,12 @@ References and resources from Sorrel's talk at LeadDev Berlin 2023.
 + Ton de Jong (2010) Cognitive load theory, educational research, and instructional design: some food for thought. Instructional Science. 38:105–134
 + John Durrant (2023) [Cognitive Load Theory](https://www.humancentricengineering.com/blog/cognitive-load-theory)
 
+## Team Topologies (and related theory)
+
++ Manuel Pais, Matthew Skelton (2018) [Team Topologies](https://teamtopologies.com/book). IT Revolution.
++ John Stevens-Hall (2020) [Complex Adaptive Systems (ii): thinking about emergence and ITSM](https://jonstevenshall.medium.com/complex-adaptive-systems-ii-thinking-about-emergence-and-itsm-afec6c3305a3). Medium.
++ Daposto (2019) [Emergent Behaviour - Theory](https://daposto.medium.com/emergent-behavior-theory-a58ef44c0cf0). Medium.
+
 ## Tools
 
 + Sorrel Harriet (2023) [Learning Culture Survey (Questions)](https://github.com/sharriet/measuring-learning-culture/tree/main) and [Example](https://forms.gle/XqdgQip5EkKoJ1wg8) 
