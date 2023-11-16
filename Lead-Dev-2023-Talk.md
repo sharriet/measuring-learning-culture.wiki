@@ -1,0 +1,29 @@
+# Learning is a core capability of teams. Here’s how to measure it.
+References and resources from Sorrel's talk at LeadDev Berlin 2023.
+
+## References
+### Learning culture
++ Anna Dillon (2021), [How to assess learning culture](https://blog.logicearth.com/en-gb/how-to-assess-learning-culture)
++ Bauer J, Rehrl M, Harteis C (2007) [Measurement of learning culture: a motivational approach](https://www.researchgate.net/profile/Christian-Harteis/publication/258447330_Measurement_of_learning_culture_a_motivational_approach/links/5acb32b94585151e80a996a8/Measurement-of-learning-culture-a-motivational-approach.pdf).
++ Garvin D, Edmondson A, Gino F (2008) [Is Yours a Learning Organisation](https://hbr.org/2008/03/is-yours-a-learning-organization). Harvard Business Review. 86:109–16.
++ Sorrel Harriet (2021) [How can we evaluate learning culture](https://sorrelharriet.medium.com/how-can-we-evaluate-learning-culture-d04e69ec9703)
+
+### Cognitive load
++ John Sweller (1994) [Cognitive Load Theory, Learning Difficulty, and Instructional Design](https://www.sciencedirect.com/science/article/abs/pii/0959475294900035). [Learning and Instruction](https://www.sciencedirect.com/journal/learning-and-instruction). 4(4):295-312.
++ Peter Gerjets, Katharina Scheiter, Gabriele Cierniak (2009) The Scientific Value of Cognitive Load Theory: A Research Agenda Based on the Structuralist View of Theories. Educational Psychology Review. 21(1):43-54
++ Fred Paas, Alexander Renkl, John Sweller (2010) [Cognitive Load Theory and Instructional Design: Recent Developments](https://www.researchgate.net/publication/261644200_Cognitive_Load_Theory_and_Instructional_Design_Recent_Developments). Educational Psychologist 38(1):1-4
++ David Stewart (2017) [A Critical Analysis of the Theoretical Construction And Empirical Measurement Of Cognitive Load](https://www.researchgate.net/publication/326461828_A_Critical_Analysis_of_the_Theoretical_Construction_And_Empirical_Measurement_Of_Cognitive_Load#fullTextFileContent) in Cognitive load measurement and application: A theoretical framework for meaningful research and practice. Routledge
++ Ton de Jong (2010) Cognitive load theory, educational research, and instructional design: some food for thought. Instructional Science. 38:105–134
++ John Durrant (2023) [Cognitive Load Theory](https://www.humancentricengineering.com/blog/cognitive-load-theory)
+
+## Tools
+
++ Sorrel Harriet (2023) Learning Culture Survey
++ Matthew Skelton (2021) [Team Cognitive Load assessment](https://github.com/TeamTopologies/Team-Cognitive-Load-Assessment)
+
+
+
+
+
+
+
