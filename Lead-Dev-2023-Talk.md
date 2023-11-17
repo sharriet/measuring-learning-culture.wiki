@@ -15,6 +15,7 @@ References and resources from Sorrel's talk at LeadDev Berlin 2023.
 + David Stewart (2017) [A Critical Analysis of the Theoretical Construction And Empirical Measurement Of Cognitive Load](https://www.researchgate.net/publication/326461828_A_Critical_Analysis_of_the_Theoretical_Construction_And_Empirical_Measurement_Of_Cognitive_Load#fullTextFileContent) in Cognitive load measurement and application: A theoretical framework for meaningful research and practice. Routledge
 + Ton de Jong (2010) Cognitive load theory, educational research, and instructional design: some food for thought. Instructional Science. 38:105–134
 + John Durrant (2023) [Cognitive Load Theory](https://www.humancentricengineering.com/blog/cognitive-load-theory)
++ Jan Derry (2020) [A Problem for Cognitive Load Theory—the Distinctively Human Life-form](https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-9752.12411). Journal of Philosophy of Education.
 
 ## Team Topologies (and related theory)
 
