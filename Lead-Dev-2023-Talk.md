@@ -8,6 +8,9 @@ References and resources from Sorrel's talk at LeadDev Berlin 2023.
 + Garvin D, Edmondson A, Gino F (2008) [Is Yours a Learning Organisation](https://hbr.org/2008/03/is-yours-a-learning-organization). Harvard Business Review. 86:109–16.
 + Sorrel Harriet (2021) [How can we evaluate learning culture](https://sorrelharriet.medium.com/how-can-we-evaluate-learning-culture-d04e69ec9703)
 
+### Experiential learning
++ David A. Kolb (1984) Experiential Learning. Prentice-Hall.
+
 ### Cognitive load
 + John Sweller (1994) [Cognitive Load Theory, Learning Difficulty, and Instructional Design](https://www.sciencedirect.com/science/article/abs/pii/0959475294900035). [Learning and Instruction](https://www.sciencedirect.com/journal/learning-and-instruction). 4(4):295-312.
 + Peter Gerjets, Katharina Scheiter, Gabriele Cierniak (2009) The Scientific Value of Cognitive Load Theory: A Research Agenda Based on the Structuralist View of Theories. Educational Psychology Review. 21(1):43-54
