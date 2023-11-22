@@ -23,7 +23,7 @@ References and resources from Sorrel's talk at LeadDev Berlin 2023.
 + John Durrant (2023) [Cognitive Load Theory](https://www.humancentricengineering.com/blog/cognitive-load-theory)
 + Jan Derry (2020) [A Problem for Cognitive Load Theory—the Distinctively Human Life-form](https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-9752.12411). Journal of Philosophy of Education.
 
-## Team Topologies (and related theory)
+### Team Topologies (and related theory)
 
 + Manuel Pais, Matthew Skelton (2018) [Team Topologies](https://teamtopologies.com/book). IT Revolution.
 + John Stevens-Hall (2020) [Complex Adaptive Systems (ii): thinking about emergence and ITSM](https://jonstevenshall.medium.com/complex-adaptive-systems-ii-thinking-about-emergence-and-itsm-afec6c3305a3). Medium.
