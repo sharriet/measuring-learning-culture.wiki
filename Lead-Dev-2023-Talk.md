@@ -1,5 +1,5 @@
 # Learning is a core capability of teams. Here’s how to measure it.
-References and resources from Sorrel's talk at LeadDev Berlin 2023.
+Sources and resources related to Sorrel's talk at LeadDev Berlin 2023.
 
 ## References
 ### Learning culture
