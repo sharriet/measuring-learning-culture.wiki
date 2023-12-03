@@ -26,7 +26,7 @@ References and resources from Sorrel's talk at LeadDev Berlin 2023.
 + Sorrel Harriet (2023) [Learning Culture Survey (Questions)](https://github.com/sharriet/measuring-learning-culture/tree/main) and [Example](https://forms.gle/XqdgQip5EkKoJ1wg8) 
 + Matthew Skelton (2021) [Team Cognitive Load assessment](https://github.com/TeamTopologies/Team-Cognitive-Load-Assessment)
 + Chris Smith (2018) [The Taps Model: A tool to explore cognitive overload](https://medium.com/ingeniouslysimple/the-taps-model-a-tool-to-explore-cognitive-overload-f2ad72c2f208). _NB: This coaching tool can be adapted for teams to facilitate conversation and discovery around team cognitive load._
-+ Matt Wynne, Sinead Shackley (2017) [4DX - a sustainable system of continuous improvement](https://vimeo.com/240145283). Agile Scotland.
++ Matt Wynne, Sinead Shackley (2017) [4DX - a sustainable system of continuous improvement](https://vimeo.com/240145283). Agile Scotland. _NB: Talks about 'number of experiments' as a team performance metric_
 
 
 
